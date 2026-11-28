@@ -2,6 +2,8 @@
 
 # RapVideoAI MCP Server
 
+[![RapVideoAI MCP connector](https://glama.ai/mcp/connectors/com.rapvideoai/rapvideoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.rapvideoai/rapvideoai)
+
 Make viral AI trend videos and personalized rap or birthday songs from your photos, right in ChatGPT, Claude, Cursor or any MCP client.
 
 **Remote server:** `https://rapvideoai.com/mcp` (Streamable HTTP, OAuth 2.1)
