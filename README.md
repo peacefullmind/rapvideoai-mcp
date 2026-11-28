@@ -74,4 +74,8 @@ url = "https://rapvideoai.com/mcp"
 
 Use photos of yourself, or of adults who agreed; never children or public figures. Photos and videos are stored in your RapVideoAI account, the same as on the website. See the [privacy policy](https://rapvideoai.com/privacy-policy).
 
+## License
+
+The connection config and docs in this repository are MIT licensed. The RapVideoAI service itself is hosted by RapVideoAI.
+
 Questions: support@rapvideoai.com

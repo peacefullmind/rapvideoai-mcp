@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rapvideoai",
+  "version": "1.0.2",
+  "description": "Make viral AI trend videos and personalized rap or birthday songs from your own photos, right in the chat.",
+  "author": {
+    "name": "RapVideoAI",
+    "email": "support@rapvideoai.com",
+    "url": "https://rapvideoai.com"
+  },
+  "homepage": "https://rapvideoai.com/developers",
+  "repository": "https://github.com/peacefullmind/rapvideoai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai video",
+    "trend videos",
+    "dance",
+    "lip sync",
+    "rap",
+    "birthday song",
+    "photo to video",
+    "tiktok",
+    "reels"
+  ],
+  "logo": "./assets/logo.png"
+}

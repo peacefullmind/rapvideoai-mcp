@@ -1,0 +1,10 @@
+{
+  "name": "rapvideoai",
+  "version": "1.0.2",
+  "description": "Make viral AI trend videos and personalized songs from your photos.",
+  "mcpServers": {
+    "rapvideoai": {
+      "httpUrl": "https://rapvideoai.com/mcp"
+    }
+  }
+}
