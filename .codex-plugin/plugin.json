@@ -1,0 +1,46 @@
+{
+  "name": "rapvideoai",
+  "version": "1.1.0",
+  "description": "Make AI trend videos, dances and personalized rap or birthday songs from your own photos.",
+  "author": {
+    "name": "RapVideoAI",
+    "email": "support@rapvideoai.com",
+    "url": "https://rapvideoai.com"
+  },
+  "homepage": "https://rapvideoai.com/developers",
+  "repository": "https://github.com/peacefullmind/rapvideoai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-video",
+    "trend-videos",
+    "dance",
+    "lip-sync",
+    "rap",
+    "photo-to-video",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "RapVideoAI",
+    "shortDescription": "Trend videos and songs from your photos",
+    "developerName": "RapVideoAI",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "What trend video can I make from this photo of me?",
+      "Make a birthday song for my friend Sam, he's always late. Here's a photo of us.",
+      "Show me effects for my dog."
+    ],
+    "websiteURL": "https://rapvideoai.com",
+    "supportURL": "https://rapvideoai.com/developers",
+    "longDescription": "RapVideoAI turns your own photos into AI trend videos, dances and personalized lip-synced songs through the hosted RapVideoAI MCP server (8 tools). Browse effects with example clips and prices without an account; sign in with OAuth to make a video with the credits in your RapVideoAI account. A failed video refunds its credits. The skills walk through each workflow: trend videos, personal songs and pet videos.",
+    "privacyPolicyURL": "https://rapvideoai.com/privacy-policy",
+    "termsOfServiceURL": "https://rapvideoai.com/terms-of-service",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

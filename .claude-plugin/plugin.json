@@ -1,0 +1,24 @@
+{
+  "name": "rapvideoai",
+  "version": "1.1.0",
+  "description": "Make AI trend videos, dances and personalized rap or birthday songs from your own photos with the RapVideoAI MCP server and 3 skills.",
+  "author": {
+    "name": "RapVideoAI",
+    "email": "support@rapvideoai.com",
+    "url": "https://rapvideoai.com"
+  },
+  "homepage": "https://rapvideoai.com/developers",
+  "repository": "https://github.com/peacefullmind/rapvideoai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai video",
+    "trend videos",
+    "dance",
+    "lip sync",
+    "rap",
+    "birthday song",
+    "photo to video",
+    "pets",
+    "mcp"
+  ]
+}

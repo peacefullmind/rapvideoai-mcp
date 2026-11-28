@@ -50,6 +50,29 @@ claude mcp add --transport http rapvideoai https://rapvideoai.com/mcp
 url = "https://rapvideoai.com/mcp"
 ```
 
+## Install as a plugin (MCP server + skills)
+
+**Claude Code**
+```bash
+/plugin marketplace add peacefullmind/rapvideoai-mcp
+/plugin install rapvideoai@rapvideoai
+```
+
+**Gemini CLI**
+```bash
+gemini extensions install https://github.com/peacefullmind/rapvideoai-mcp
+```
+
+**Codex** reads `.codex-plugin/plugin.json` and **Cursor** reads `plugin.json` when this repository is added as a plugin.
+
+## Skills
+
+| Skill | Use it for |
+|---|---|
+| [`rapvideoai-trend-video`](skills/rapvideoai-trend-video/SKILL.md) | A trend, dance or meme effect from your photos |
+| [`rapvideoai-personal-song`](skills/rapvideoai-personal-song/SKILL.md) | A lip-synced rap, birthday, love or Christmas song about real people |
+| [`rapvideoai-pet-video`](skills/rapvideoai-pet-video/SKILL.md) | A trend, dance or rap video starring your dog or cat |
+
 ## Tools
 
 | Tool | What it does | Sign-in |

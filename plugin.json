@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rapvideoai",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Make viral AI trend videos and personalized rap or birthday songs from your own photos, right in the chat.",
   "author": {
     "name": "RapVideoAI",

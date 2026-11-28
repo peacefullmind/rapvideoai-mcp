@@ -1,0 +1,20 @@
+{
+  "name": "rapvideoai",
+  "owner": {
+    "name": "RapVideoAI",
+    "email": "support@rapvideoai.com"
+  },
+  "metadata": {
+    "description": "RapVideoAI's Claude plugin: the RapVideoAI MCP server plus skills that turn your photos into trend videos and personalized songs."
+  },
+  "plugins": [
+    {
+      "name": "rapvideoai",
+      "source": "./",
+      "description": "Make trend videos, dances and personalized songs from your photos with the RapVideoAI MCP server and 3 skills.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "homepage": "https://rapvideoai.com/developers"
+    }
+  ]
+}
