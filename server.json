@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rapvideoai/rapvideoai",
+  "title": "RapVideoAI",
+  "description": "Make viral AI trend videos and personalized rap or birthday songs from your photos, in chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rapvideoai.com/developers",
+  "remotes": [{ "type": "streamable-http", "url": "https://rapvideoai.com/mcp" }]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rapvideoai": {
+      "type": "http",
+      "url": "https://rapvideoai.com/mcp"
+    }
+  }
+}
