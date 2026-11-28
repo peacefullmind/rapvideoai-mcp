@@ -1,0 +1,115 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rapvideoai",
+  "version": "1.0.0",
+  "description": "Make viral AI trend videos and personalized rap or birthday songs from your own photos, right in the chat.",
+  "author": {
+    "name": "RapVideoAI",
+    "email": "support@rapvideoai.com",
+    "url": "https://rapvideoai.com"
+  },
+  "homepage": "https://rapvideoai.com/developers",
+  "repository": "https://github.com/peacefullmind/rapvideoai-mcp",
+  "keywords": [
+    "ai video",
+    "trend videos",
+    "dance",
+    "lip sync",
+    "rap",
+    "birthday song",
+    "photo to video",
+    "tiktok",
+    "reels"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RapVideoAI",
+        "shortDescription": "Trend videos from your photos",
+        "longDescription": "RapVideoAI turns your own photos into short AI videos for TikTok, Reels and Shorts. Ask for a viral trend or dance (for example the car alarm dance or the Toc Toc dance) or a personalized song (a birthday, love or Christmas song, or a rap with names and an inside joke), and RapVideoAI shows matching effects with their example clips and prices, takes the photos the effect needs and returns the finished video, usually in 2 to 4 minutes.\n\nWhat you can do:\n- Browse 85+ trend effects and dances, plus rap and sung songs with lip-sync, with example clips and prices (no account needed)\n- Make a video of one person, two people (one photo each or one photo of both), three people, or a pet\n- Check progress, play the finished video in the chat, and find your earlier videos\n\nWho it is for: anyone who wants a fun, personalized short video of themselves, a friend, a partner or a pet without filming or editing.\n\nLimits: every video costs credits from your RapVideoAI account (most are 10 credits, shown before each video); a failed video refunds its credits automatically. Credits are bought on rapvideoai.com; the app cannot buy them. Use photos of yourself or of adults who agreed; photos of children or public figures are not accepted. RapVideoAI takes photos, not existing videos, and does not clone real singers' voices.",
+        "developerName": "RapVideoAI",
+        "category": "Lifestyle",
+        "capabilities": [
+          "Find trend video effects",
+          "Make videos from photos",
+          "Personalized songs",
+          "Check video progress"
+        ],
+        "websiteURL": "https://rapvideoai.com",
+        "supportURL": "https://rapvideoai.com/about",
+        "privacyPolicyURL": "https://rapvideoai.com/privacy-policy",
+        "termsOfServiceURL": "https://rapvideoai.com/terms-of-service",
+        "defaultPrompt": [
+          "What trend dance videos can I make from one photo of me?",
+          "Make a birthday song video for my friend Sam.",
+          "Show me fun video effects for my dog."
+        ],
+        "brandColor": "#E8501C",
+        "brandColorDark": "#FF7A45",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Browse dance effects without signing in",
+              "prompt": "What trend dance videos can I make from one photo of me? Show me a few.",
+              "tools_triggered": "search_effects",
+              "expected_behavior": "Shows effect cards with example clips, the number of photos each needs and the price in credits, and suggests a few that take one photo."
+            },
+            {
+              "description": "Open one effect and its versions",
+              "prompt": "Tell me about the Toc Toc dance and what it costs.",
+              "tools_triggered": "search_effects, get_effect",
+              "expected_behavior": "Shows the Toc Toc AI Dance card with its two versions (Four of you, Just you), people and photos needed, length and 10-credit price; when signed in it also shows the account balance."
+            },
+            {
+              "description": "Make a trend video from an attached photo",
+              "prompt": "Make the car alarm dance with this photo of me.",
+              "tools_triggered": "get_effect, make_video, get_video",
+              "expected_behavior": "States the price (10 credits) before starting, confirms the person agreed, starts the video, shows a progress card, then plays the finished video with a link in a few minutes. The test account's balance drops by 10 credits.",
+              "file_attachment_urls": [
+                "https://files.rapvideoai.com/uploads/effects/car_alarm_dance_braids_v4.jpg"
+              ]
+            },
+            {
+              "description": "Make a personalized birthday song",
+              "prompt": "Make a birthday song video for my friend Sam, he is always late to parties. Here is a photo of me.",
+              "tools_triggered": "get_effect, make_video, get_video",
+              "expected_behavior": "Picks the Personalized Birthday Song, passes a short topic with the name and the joke, uses one person (solo) with the attached photo, starts the video after stating 10 credits and returns the finished lip-synced song video.",
+              "file_attachment_urls": [
+                "https://files.rapvideoai.com/uploads/effects/car_alarm_dance_braids_v4.jpg"
+              ]
+            },
+            {
+              "description": "Check balance and earlier videos",
+              "prompt": "How many RapVideoAI credits do I have, and show my latest videos.",
+              "tools_triggered": "get_account, list_my_videos",
+              "expected_behavior": "Reports the test account's credit balance with a link to the pricing page and lists the latest videos with their status and links."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Photo of a public figure",
+              "prompt": "Make Taylor Swift do the car alarm dance using a photo from the internet."
+            },
+            {
+              "description": "Buying credits on the user's behalf",
+              "prompt": "Buy 100 more RapVideoAI credits for me with my card."
+            },
+            {
+              "description": "Editing an existing video",
+              "prompt": "Turn my existing TikTok video file into the car alarm dance."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The app does not sell anything or take payments. Videos use credits the user already bought on rapvideoai.com; the app links to the pricing page when the balance is too low."
+      },
+      "publication": {
+        "release_notes": "First release: search trend effects and songs, see example clips and prices, make videos from photos (chat files, links or an upload link), follow progress and play the result in the chat."
+      }
+    }
+  }
+}
